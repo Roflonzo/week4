@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(72, 166, 243);
+}
+
+.heading {
+    text-align: center;
+    font-size: 5rem;
+    font-family: "Macondo", cursive;
+    color: orange;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.heading {
+    animation: fadeIn 3s ease-out;
+}
+
+.omelette{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@keyframes growIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.omelette {
+    animation: growIn 2s ease-out;
+    transition: transform 0.5s ease;
+}
+
+.omelette:hover {
+    transform: scale(1.05);
+}
+
+.comment{
+    text-align: center;
+    color: rgb(255, 228, 74);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+
+.things_needed{
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(53, 196, 76);
+}
+
+.container{
+    text-align: center;
+}
+
+ul.list{
+    display: inline-block;
+    text-align: left;
+}
+
+
+.instructions{
+    text-align: center;
+    color: rgb(175, 25, 25);
+    font-size: 2rem;
+}
+.table{
+    margin-left: auto;
+    margin-right: auto; 
+    margin-bottom: 1rem;
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.table {
+    animation: slideUp 1.5s ease-out 0.5s both;
+}
+
+.footer{
+    text-align: center;
+}
